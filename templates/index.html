@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QueryAI Studio</title>
+
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="app-navbar">
+    <div class="logo">QueryAI Studio</div>
+    <a href="/" class="back">← Home</a>
+</header>
+
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Natural Language → SQL</h2>
+
+        <textarea id="query" placeholder="Ask something like: show all users who signed up last year"></textarea>
+
+        <div class="buttons">
+            <button onclick="generateSQL()">Generate SQL</button>
+            <button class="run" onclick="runSQL()">Run Query</button>
+        </div>
+
+    </div>
+
+
+<div class="result-grid">
+
+    <div class="box">
+        <div class="box-header">
+            <h3>Generated SQL</h3>
+            <button class="copy-btn" onclick="copyText('sqlBox')">
+                <i class="fa-regular fa-copy"></i>
+            </button>
+        </div>
+        <pre id="sqlBox"></pre>
+    </div>
+
+    <div class="box">
+        <div class="box-header">
+            <h3>Result</h3>
+            <button class="copy-btn" onclick="copyText('resultBox')">
+                <i class="fa-regular fa-copy"></i>
+            </button>
+        </div>
+        <pre id="resultBox"></pre>
+    </div>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
